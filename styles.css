@@ -1366,3 +1366,8 @@ body {
     box-shadow: 0 1px 2px rgb(37 31 33 / 6%), 0 18px 48px -30px rgb(37 31 33 / 45%);
 }
 @media (min-width: 720px) { #root { padding: 40px 24px 72px; } }
+
+/* PDF download action next to the order button */
+.site-pdf { background: transparent; border-color: var(--ds-ink-3); }
+.site-pdf:hover { background: var(--ds-raised); }
+.site-order + .site-pdf { margin-top: 8px; }

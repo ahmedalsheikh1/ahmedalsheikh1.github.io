@@ -1,5 +1,5 @@
 /* Service worker: keeps the page shell, photos and fonts available offline. */
-const CORE = 'elham-core-v1';
+const CORE = 'elham-core-v2';
 const CORE_FILES = [
     './',
     'index.html',
